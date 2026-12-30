@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hey, ich bin Maxim 👋
 
-<!--
-**CoCoGames-1000/CoCoGames-1000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ich mache **CocoGames** und baue gerade am **CG-Launcher**, einem eigenen Launcher für Minecraft.
 
-Here are some ideas to get you started:
+### 🚀 Woran ich arbeite
+- **CG-Launcher:** Mods, Profile, Cosmetics und ein eigener Ingame-Client
+- **Was Neues für 2027:** Dazu sage ich noch nichts 👀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Womit ich baue
+JavaScript · Electron · Java · Claude Code
+
+### 🔗 Hier findest du mich
+[Launcher laden](https://cg.coco-ent.com) · [Discord](https://discord.gg/XYB4mSqFyX) · [YouTube](https://www.youtube.com/@CG-Launcher) · [Website](https://coco-ent.com)
